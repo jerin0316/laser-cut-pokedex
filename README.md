@@ -48,6 +48,14 @@ The current program features:
 
 [**View LCD Python Code**](code/pokedex_lcd.py)
 
+### Wiring Diagram
+
+The following diagram illustrates the electrical connections between the Raspberry Pi Pico and the LCD display.
+
+![Pokédex Wiring Diagram](images/wiring-diagram.png)
+
+The editable Fritzing project is available [here](electronics/pokedex-wiring-diagram.fzz).
+
 ### External Libraries & Acknowledgments
 
 This project references MicroPython code and LCD libraries from the Northeastern University First Year Engineering Learning & Innovation Center (FYELIC).
