@@ -1,7 +1,7 @@
 
 # Laser-Cut Pokédex
 
-A custom Pokédex-inspired device designed in AutoCAD and fabricated using laser-cut wooden components. The enclosure houses a Raspberry Pi LCD display and recreates the recognizable form factor of the Pokédex from the Pokémon franchise.
+A custom Pokédex-inspired device designed in AutoCAD and fabricated using laser-cut wooden components. The enclosure houses a Raspberry Pi Pico and 16x2 LCD display, recreating the recognizable form factor of the Pokédex from the Pokémon franchise.
 
 ## Project Overview
 
@@ -11,9 +11,10 @@ This project explores CAD design, digital fabrication, and electronics integrati
 
 - **Custom CAD Design:** Enclosure designed in AutoCAD with geometry prepared for laser cutting.
 - **Wooden Construction:** Laser-cut wooden panels assembled to form the device housing.
-- **LCD Integration:** Raspberry Pi LCD fitted into the front of the enclosure.
+- **LCD Integration:** 16x2 LCD display fitted into the front of the enclosure and controlled by a Raspberry Pi Pico.
 - **Rear Indicator Opening:** Small opening allows the LCD's indicator light to remain visible from the back.
 - **Accessible Wiring:** Exposed wiring connections provide visibility and access to electronic components.
+- **Painted Finish:** Painted exterior to improve the appearance of the enclosure.
 
 ## Tools & Technologies
 
@@ -23,6 +24,15 @@ This project explores CAD design, digital fabrication, and electronics integrati
 - Raspberry Pi Pico
 - 16x2 LCD Display
 - MicroPython
+
+## Materials
+
+- Wood
+- Paint
+- Super Glue
+- Electrical Wiring
+- LCD Display
+- Raspberry Pi Pico
 
 ## Software & Electronics
 
@@ -36,21 +46,35 @@ The current program features:
 
 ### Source Code
 
-The LCD display program is available in [`code/pokedex_lcd.py`](code/pokedex_lcd.py).
+[View LCD Python Code](code/pokedex_lcd.py)
 
 ## Fabrication Process
 
-The enclosure was designed in AutoCAD, with individual wooden components prepared for laser cutting and assembled into the final housing. The LCD was integrated into the front panel, while the rear design accommodates the indicator light and accessible wiring connections.
+1. **CAD Design:** Designed the enclosure in AutoCAD, preparing the geometry for laser cutting.
+2. **Laser Cutting:** Fabricated the individual wooden enclosure components.
+3. **Assembly:** Joined the wooden components using super glue.
+4. **Finishing:** Applied paint to the wooden enclosure.
+5. **Electronics Integration:** Installed the LCD display and Raspberry Pi Pico, with accessible wiring connections and a rear indicator opening.
 
 ## Project Gallery
 
-<!-- Add project photographs here -->
+### Finished Product
+
+![Hero View](images/hero.jpg)
+
+### Design & Construction
 
 ![Front View](images/front-view.jpg)
 
 ![Rear View](images/rear-view.jpg)
 
 ![Side View](images/side-view.jpg)
+
+### Electronics & Assembly
+
+![LCD Detail](images/lcd-detail.jpg)
+
+![Assembly](images/assembly.jpg)
 
 ## Inspiration & Disclaimer
 
