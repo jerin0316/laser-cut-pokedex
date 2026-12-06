@@ -72,21 +72,19 @@ Special thanks to FYELIC at Northeastern University for providing these educatio
 
 ### Finished Product
 
-![Hero View](images/hero.jpg)
+![Hero View](images/hero.jpeg)
 
 ### Design & Construction
 
-![Front View](images/front-view.jpg)
+![Front View](images/front-view.jpeg)
 
-![Rear View](images/rear-view.jpg)
+![Rear View](images/rear-view.jpeg)
 
-![Side View](images/side-view.jpg)
+![Side View](images/side-view.jpeg)
 
 ### Electronics & Assembly
 
-![LCD Detail](images/lcd-detail.jpg)
-
-![Assembly](images/assembly.jpg)
+![Assembly](images/assembly.jpeg)
 
 ## Inspiration & Disclaimer
 
