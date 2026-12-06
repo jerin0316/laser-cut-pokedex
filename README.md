@@ -42,11 +42,23 @@ The current program features:
 - Character-by-character text animation.
 - Two-line LCD text display.
 - Blinking cursor functionality.
-- Startup message displaying "Choose your Pokemon!"
+- Startup message displaying **"Choose your Pokemon!"**
 
 ### Source Code
 
-[View LCD Python Code](code/pokedex_lcd.py)
+[**View LCD Python Code**](code/pokedex_lcd.py)
+
+### External Libraries & Acknowledgments
+
+This project references MicroPython code and LCD libraries from the Northeastern University First Year Engineering Learning & Innovation Center (FYELIC).
+
+- **Organization:** First Year Engineering Learning & Innovation Center (FYELIC), Northeastern University
+- **Repository:** [**FYELIC MicroPython**](https://github.com/fyelic/fyelic-micropython)
+- **Referenced libraries:** `pico_i2c_lcd.py` and `lcd_api.py`
+
+The main program, `pokedex_lcd.py`, was developed for this project. Credit for the supporting libraries belongs to their original contributors.
+
+Special thanks to FYELIC at Northeastern University for providing these educational resources.
 
 ## Fabrication Process
 
