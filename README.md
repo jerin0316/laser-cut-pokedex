@@ -52,9 +52,9 @@ The current program features:
 
 The following diagram illustrates the electrical connections between the Raspberry Pi Pico and the LCD display.
 
-![Pokédex Wiring Diagram](images/wiring-diagram.png)
+![Pokédex Wiring Diagram](images/wire-diagram.png)
 
-The editable Fritzing project is available [here](electronics/pokedex-wiring-diagram.fzz).
+The editable Fritzing project is available [here](electronics/wire-diagram.fzz).
 
 ### External Libraries & Acknowledgments
 
